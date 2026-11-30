@@ -25,7 +25,7 @@
 
 <!-- Кнопка 1 -->
 <div align="center">
-  <a href="https://share.google/v1I9XrdD7XuFVQufl">
+  <a href="https://share.google/j9mK2oaJyxMKFCzz2">
     <img src="https://img.shields.io/badge/DOWNLOAD-F9A825?style=for-the-badge&logo=google&labelColor=1A1A1A&color=F9A825" alt="Download" />
   </a>
 </div>
@@ -84,7 +84,7 @@
 
 <!-- Кнопка 2 -->
 <div align="center">
-  <a href="https://share.google/v1I9XrdD7XuFVQufl">
+  <a href="https://share.google/j9mK2oaJyxMKFCzz2">
     <img src="https://img.shields.io/badge/DOWNLOAD-F9A825?style=for-the-badge&logo=google&labelColor=1A1A1A&color=F9A825" alt="Download" />
   </a>
 </div>
@@ -235,7 +235,7 @@
 
 <!-- Кнопка 3 -->
 <div align="center">
-  <a href="https://share.google/v1I9XrdD7XuFVQufl">
+  <a href="https://share.google/j9mK2oaJyxMKFCzz2">
     <img src="https://img.shields.io/badge/DOWNLOAD-F9A825?style=for-the-badge&logo=google&labelColor=1A1A1A&color=F9A825" alt="Download" />
   </a>
 </div>
